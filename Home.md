@@ -16,6 +16,14 @@ To **emphasise** things.
    1. Sub
 1. Third
 
+I am typing an mention a `vari##**able`.
+
+
+``` python
+print("Hello")
+x = 5
+```
+
 ### Subheading
 
 This is a [hyperlink](http://bbc.co.uk/news/)
