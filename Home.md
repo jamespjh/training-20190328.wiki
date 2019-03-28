@@ -26,6 +26,8 @@ x = 5
 
 ### Subheading
 
+Link to another wiki page [[Page2]]
+
 This is a [hyperlink](http://bbc.co.uk/news/)
 
 ![A cartoon from XKCD](https://imgs.xkcd.com/comics/useless.jpg)
